@@ -1,5 +1,6 @@
    Am studiat tema si am urmarit cateva tutoriale cum sa creez aceasta aplicatie, dar inca nu am reusit sa ma organizez cum sa sciu cod :) 
    M-am gandit sa impart proiectul in mai multe faze simple: 
+
 Faza 1: Sa creez doar un view principal care sa fie o lista cu orasele pentru care doresc sa afisez vremea
         Deoarece este prima aplicatie o sa am nevoie de ajutor mai mult la inceput:
           Cum sa stochez orasele? intr-un fisier resorce sau o baza de date? sau sa le adaug hardcodate?
