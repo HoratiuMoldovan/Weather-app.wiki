@@ -13,6 +13,6 @@ Fiecare faza poate contine mai multe commit-uri in functie de cum inaintez cu pr
 
 Dupa ce o sa termin aceste faze am sa pot sa lucrez mai mult la adaugare de noi functionalitati si noi view-uri in functie de cum dobandesc cunostinte noi.
 
-As vrea sa adaug intrebari aici si cand ai timp sa raspunzi, esti de acord cu aceasta abordare?
+As vrea sa adaug intrebari aici si cand ai timp sa raspunzi, esti de acord cu aceasta abordare? 
 
 
