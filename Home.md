@@ -6,7 +6,9 @@ Faza 1: Sa creez doar un view principal care sa fie o lista cu orasele pentru ca
           Cum sa stochez orasele? intr-un fisier resorce sau o baza de date? sau sa le adaug hardcodate?
  
 Faza 2: Sa creez un view care sa aibe o imagine cu starea vremii si informatia despre vreme (temp)
+
 Faza 3: Sa creez call-ul pentru a aduce imaginea si informatia despre vreme.
+
 Faza 4: Sa fac legatura intre orasul care il aleg si ceea ce afisez
 
 Fiecare faza poate contine mai multe commit-uri in functie de cum inaintez cu proiectul.
